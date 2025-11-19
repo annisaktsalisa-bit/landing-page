@@ -1,0 +1,219 @@
+/* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #f8f8f8;
+            color: #333;
+        }
+
+        /* ==========================
+           NAVBAR
+        ========================== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 25px;
+            background: black;
+        }
+
+        .navbar .logo img {
+            height: 40px;
+            width: auto;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-menu li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .nav-menu li a:hover {
+            color: #e6064c;
+        }
+
+        /* ==========================
+           HERO SECTIONS
+        ========================== */
+        .hero1, .hero5 {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            text-align: center;
+            padding: 0 20px;
+            color: white;
+            position: relative;
+        }
+
+        .hero1::before, .hero5::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: #e6064c;
+            z-index: 1;
+        }
+
+        .hero1 > *, .hero5 > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero1 {
+            background-image: url("images/images.jpg"); 
+        }
+        .hero5 { background-image: url("images/images1.jpg"); }
+
+        /* Hero2, Hero3, Hero4 dengan gambar di samping */
+        .hero2, .hero3, .hero4 {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            background: #e6064c;
+        }
+
+        /* Overlay supaya teks lebih terbaca */
+        .hero2::before, .hero3::before, .hero4::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.35);
+            z-index: 1;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            max-width: 1000px;
+            width: 100%;
+            padding: 0 20px;
+            z-index: 2;
+        }
+
+        .hero-content.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .hero-text {
+            flex: 1;
+            color: white;
+            text-align: left;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .hero-text a {
+            background: white;
+            color: #e6064c;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .hero-text a:hover {
+            background: #ff0062;
+            color: white;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        /* ==========================
+           ABOUT SECTION
+        ========================== */
+        .about {
+            padding: 80px 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .about h2 {
+            font-size: 2rem;
+            color: #e6064c;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        /* ==========================
+           FOOTER
+        ========================== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #cd0d49;
+            color: white;
+        }
+
+        /* ==========================
+           RESPONSIVE
+        ========================== */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hero1 h1, .hero5 h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-content {
+                flex-direction: column;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-image {
+                margin-top: 20px;
+            }
+        }
+    
