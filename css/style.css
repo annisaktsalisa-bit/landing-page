@@ -78,9 +78,9 @@
         }
 
         .hero1 {
-            background-image: url("images/images.jpg"); 
+            background-image: url("../images/images.jpg"); 
         }
-        .hero5 { background-image: url("images/images1.jpg"); }
+        .hero5 { background-image: url("../images/images1.jpg"); }
 
         /* Hero2, Hero3, Hero4 dengan gambar di samping */
         .hero2, .hero3, .hero4 {
@@ -216,4 +216,5 @@
                 margin-top: 20px;
             }
         }
+
     
